@@ -1,0 +1,15 @@
+Package: scapeprofitge
+Type: Package
+Title: Compare Weighted Grand Exchange Production Scenarios
+Version: 0.1.0
+Authors@R: person("ScapeProfit", "Contributors", role = c("aut", "cre"), email = "jiankn@users.noreply.github.com")
+Description: Compares production routes in Old School RuneScape using explicitly
+    weighted scenarios for cost, sale price, quantity and throughput. Applies
+    whole-coin Grand Exchange fees and describes the distribution of modeled
+    hourly net profit, including loss probability and a lower-tail quantile.
+    All inputs are supplied by the user and can be analyzed offline.
+License: MIT + file LICENSE
+URL: https://scapeprofit.com/money-making/, https://github.com/jiankn/scapeprofit-ge-scenarios-r
+BugReports: https://github.com/jiankn/scapeprofit-ge-scenarios-r/issues
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
